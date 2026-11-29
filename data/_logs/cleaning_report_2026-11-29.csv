@@ -1,0 +1,13 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,347,30061,2 строк → 1; min_price=347; best_merchant='Sulpak'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,347,30062,2 строк → 1; min_price=347; best_merchant='Sulpak'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,474,573,2 строк → 1; min_price=474; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,474,573,2 строк → 1; min_price=474; best_merchant='Magnum'
+6_outliers,flagged,abnormal_delta_reviews,133571928,Влажные салфетки Flovell Care Fruits 15 шт белый,20,21575,Δreviews=37 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,118306313,"Корзина универсальная 20x14x7 см, пластик",190,1868,Δreviews=9 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,112640978,"Набор органайзеров для нижнего белья белый, серый, 6 шт",1599,2299,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,347,30061,Δreviews=175 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11330,656,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,143855637,Зеркало напольное Element 50x160 см,14390,356,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,140052753,Кондиционер для белья Lenor Скандинавская Весна 59 стирок 1239 мл,2644,1161,Δreviews=16 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,131704162,Снегоуборочная машина ANHOS профессиональная ANA-23 усиленный сверхпрочный,48500,133,Δreviews=133 > threshold=5 (Q3+3.0·IQR)
