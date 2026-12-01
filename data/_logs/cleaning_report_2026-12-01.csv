@@ -1,0 +1,23 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,299,30459,2 строк → 1; min_price=299; best_merchant='30489480'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,299,30459,2 строк → 1; min_price=299; best_merchant='30489480'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,474,575,2 строк → 1; min_price=474; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,474,575,2 строк → 1; min_price=474; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,150647393,"Комплект Sathome 500x270 см 5 шт, велюр, белый, бежевый",29500,78,2 строк → 1; min_price=29500; best_merchant='30438486'
+2_dedup,merged,duplicate_sku,150647393,"Комплект Sathome 500x270 см 5 шт, велюр, белый, бежевый",29500,78,2 строк → 1; min_price=29500; best_merchant='30438486'
+2_dedup,merged,duplicate_sku,114105077,"Мусорное ведро ALTA HOME 24 л 25x25x38 см, пластик",10246,111,2 строк → 1; min_price=10246; best_merchant='30429212'
+2_dedup,merged,duplicate_sku,114105077,"Мусорное ведро ALTA HOME 24 л 25x25x38 см, пластик",10246,111,2 строк → 1; min_price=10246; best_merchant='30429212'
+2_dedup,merged,duplicate_sku,145494203,"Happiness коробка универсальная 60x40x40 см, картон",7299,39,2 строк → 1; min_price=7299; best_merchant='30400127'
+2_dedup,merged,duplicate_sku,145494203,"Happiness коробка универсальная 60x40x40 см, картон",7299,39,2 строк → 1; min_price=7299; best_merchant='30400127'
+2_dedup,merged,duplicate_sku,145530186,"Машинка Prime House от сети, кол-во насадок: 1",4750,216,2 строк → 1; min_price=4750; best_merchant='30350675'
+2_dedup,merged,duplicate_sku,145530186,"Машинка Prime House от сети, кол-во насадок: 1",4750,216,2 строк → 1; min_price=4750; best_merchant='30350675'
+6_outliers,flagged,abnormal_delta_reviews,116664159,"Тряпка для зеркал и стекол, для мебели, для металлических поверхностей, для пола",673,3988,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,118306313,"Корзина универсальная 20x14x7 см, пластик",190,1883,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,299,30459,Δreviews=194 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116427365,Стиральный порошок Ariel Color автомат 15 кг,13999,686,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11964,674,Δreviews=10 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142513353,"Подушка NikStory 50x70 см, файбер",1590,1291,Δreviews=9 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,114269290,Отбеливатель Taza кислородный 1000 гр,2749,11147,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,140052753,Кондиционер для белья Lenor Скандинавская Весна 59 стирок 1239 мл,2644,1176,Δreviews=9 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,103071194,Средство для мытья посуды Fairy сочный лимон 900 мл,1383,659,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,143846064,"Подушка NikStory 50x70 см, силиконизированное волокно",3590,1118,Δreviews=8 > threshold=5 (Q3+3.0·IQR)
