@@ -1,0 +1,13 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,290,30617,2 строк → 1; min_price=290; best_merchant='15849029'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,290,30617,2 строк → 1; min_price=290; best_merchant='15849029'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,474,576,2 строк → 1; min_price=474; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,474,576,2 строк → 1; min_price=474; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,104962569,Бумага туалетная Белоснежка 12 шт,1700,1089,2 строк → 1; min_price=1700; best_merchant='30491220'
+2_dedup,merged,duplicate_sku,104962569,Бумага туалетная Белоснежка 12 шт,1700,1089,2 строк → 1; min_price=1700; best_merchant='30491220'
+2_dedup,merged,duplicate_sku,101191530,Губки для посуды Paclan Practi Universal 5 шт,549,366,2 строк → 1; min_price=549; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,101191530,Губки для посуды Paclan Practi Universal 5 шт,549,366,2 строк → 1; min_price=549; best_merchant='Magnum'
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,290,30617,Δreviews=158 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11964,685,Δreviews=11 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,143855637,Зеркало напольное Element 50x160 см,14390,365,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,140052753,Кондиционер для белья Lenor Скандинавская Весна 59 стирок 1239 мл,2644,1185,Δreviews=9 > threshold=5 (Q3+3.0·IQR)
