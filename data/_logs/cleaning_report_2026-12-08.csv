@@ -1,0 +1,11 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,300,31414,2 строк → 1; min_price=300; best_merchant='18538221'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,300,31414,2 строк → 1; min_price=300; best_merchant='18538221'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,499,579,2 строк → 1; min_price=499; best_merchant='30481281'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,499,579,2 строк → 1; min_price=499; best_merchant='30481281'
+2_dedup,merged,duplicate_sku,104962569,Бумага туалетная Белоснежка 12 шт,1620,1097,2 строк → 1; min_price=1620; best_merchant='30471442'
+2_dedup,merged,duplicate_sku,104962569,Бумага туалетная Белоснежка 12 шт,1620,1097,2 строк → 1; min_price=1620; best_merchant='30471442'
+6_outliers,flagged,abnormal_delta_reviews,113091770,Салфетки влажные Tomiko детские 120 шт,1299,1928,Δreviews=9 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,300,31414,Δreviews=154 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11969,718,Δreviews=11 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,140052753,Кондиционер для белья Lenor Скандинавская Весна 59 стирок 1239 мл,2644,1237,Δreviews=11 > threshold=5 (Q3+3.0·IQR)
