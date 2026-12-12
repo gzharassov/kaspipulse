@@ -1,0 +1,9 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,580,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,580,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,104962569,Бумага туалетная Белоснежка 12 шт,1719,1101,2 строк → 1; min_price=1719; best_merchant='30471442'
+2_dedup,merged,duplicate_sku,104962569,Бумага туалетная Белоснежка 12 шт,1719,1101,2 строк → 1; min_price=1719; best_merchant='30471442'
+6_outliers,flagged,abnormal_delta_reviews,116709630,"Пищевая пленка 216181907 для фруктов и овощей, для хранения продуктов, универсал",190,2931,Δreviews=15 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11590,755,Δreviews=22 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,315,31955,Δreviews=209 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,140052753,Кондиционер для белья Lenor Скандинавская Весна 59 стирок 1239 мл,2644,1275,Δreviews=13 > threshold=9 (Q3+3.0·IQR)
