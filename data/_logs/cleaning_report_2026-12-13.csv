@@ -1,0 +1,14 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,394,32079,2 строк → 1; min_price=394; best_merchant='Sulpak'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,394,32079,2 строк → 1; min_price=394; best_merchant='Sulpak'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,580,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,580,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,143855637,Зеркало напольное Element 50x160 см,13950,383,2 строк → 1; min_price=13950; best_merchant='30492208'
+2_dedup,merged,duplicate_sku,143855637,Зеркало напольное Element 50x160 см,13950,383,2 строк → 1; min_price=13950; best_merchant='30492208'
+2_dedup,merged,duplicate_sku,101191530,Губки для посуды Paclan Practi Universal 5 шт,643,368,2 строк → 1; min_price=643; best_merchant='370014'
+2_dedup,merged,duplicate_sku,101191530,Губки для посуды Paclan Practi Universal 5 шт,643,368,2 строк → 1; min_price=643; best_merchant='370014'
+2_dedup,merged,duplicate_sku,146325554,Умное зеркало настенное NAZARMIR 009 60x80 см,16990,214,2 строк → 1; min_price=16990; best_merchant='30400872'
+2_dedup,merged,duplicate_sku,146325554,Умное зеркало настенное NAZARMIR 009 60x80 см,16990,214,2 строк → 1; min_price=16990; best_merchant='30400872'
+6_outliers,flagged,abnormal_delta_reviews,114269290,Отбеливатель Taza кислородный 1000 гр,2670,11199,Δreviews=9 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,394,32079,Δreviews=124 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,120567772,"Клеенка Home Master 250x140 см, ПВХ, силикон, 1 шт",4745,235,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
