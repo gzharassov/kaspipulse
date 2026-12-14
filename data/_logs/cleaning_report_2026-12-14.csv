@@ -1,0 +1,9 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,143080269,Бумажные салфетки XianLi 6 шт,1390,1469,2 строк → 1; min_price=1390; best_merchant='30334722'
+2_dedup,merged,duplicate_sku,143080269,Бумажные салфетки XianLi 6 шт,1390,1469,2 строк → 1; min_price=1390; best_merchant='30334722'
+2_dedup,merged,duplicate_sku,128999593,"Декоративная свеча Декоративная 4 см, 24 шт",1987,316,2 строк → 1; min_price=1987; best_merchant='30438586'
+2_dedup,merged,duplicate_sku,128999593,"Декоративная свеча Декоративная 4 см, 24 шт",1987,316,2 строк → 1; min_price=1987; best_merchant='30438586'
+6_outliers,flagged,abnormal_delta_reviews,114269290,Отбеливатель Taza кислородный 1000 гр,2670,11207,Δreviews=8 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116427365,Стиральный порошок Ariel Color автомат 15 кг,13690,736,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,136705903,"Mercado полка MR-2002-1 2 шт, металл",2888,2353,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,311,32210,Δreviews=131 > threshold=5 (Q3+3.0·IQR)
