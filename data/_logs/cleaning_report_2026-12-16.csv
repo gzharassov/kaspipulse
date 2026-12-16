@@ -1,0 +1,19 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,107515171,Ложка Искринка белая 10 шт,90,81,2 строк → 1; min_price=90; best_merchant='30420557'
+2_dedup,merged,duplicate_sku,107515171,Ложка Искринка белая 10 шт,90,81,2 строк → 1; min_price=90; best_merchant='30420557'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,336,32370,2 строк → 1; min_price=336; best_merchant='30489481'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,336,32370,2 строк → 1; min_price=336; best_merchant='30489481'
+2_dedup,merged,duplicate_sku,123148335,"Скатерть 150x150 см, тефлон, 1 шт",4961,219,2 строк → 1; min_price=4961; best_merchant='30368756'
+2_dedup,merged,duplicate_sku,123148335,"Скатерть 150x150 см, тефлон, 1 шт",4961,219,2 строк → 1; min_price=4961; best_merchant='30368756'
+2_dedup,merged,duplicate_sku,104886324,"Люстра потолочная Империя света LED, кол-во ламп: 5 шт",14900,121,2 строк → 1; min_price=14900; best_merchant='18715072'
+2_dedup,merged,duplicate_sku,104886324,"Люстра потолочная Империя света LED, кол-во ламп: 5 шт",14900,121,2 строк → 1; min_price=14900; best_merchant='18715072'
+2_dedup,merged,duplicate_sku,139108975,"Зеркало настенное, настольное Miline 139108706 60x60 см",17900,84,2 строк → 1; min_price=17900; best_merchant='9818048'
+2_dedup,merged,duplicate_sku,139108975,"Зеркало настенное, настольное Miline 139108706 60x60 см",17900,84,2 строк → 1; min_price=17900; best_merchant='9818048'
+2_dedup,merged,duplicate_sku,143032515,"Казан MasterShef 8.6 л, алюминий",19250,145,2 строк → 1; min_price=19250; best_merchant='10854001'
+2_dedup,merged,duplicate_sku,143032515,"Казан MasterShef 8.6 л, алюминий",19250,145,2 строк → 1; min_price=19250; best_merchant='10854001'
+2_dedup,merged,duplicate_sku,17900347,"Электрогенератор 5 кВт 220В БГ 6500 Р Ресанта бензиновый 4-х тактный двигатель, ",249890,14,2 строк → 1; min_price=249890; best_merchant='Sulpak'
+2_dedup,merged,duplicate_sku,17900347,"Электрогенератор 5 кВт 220В БГ 6500 Р Ресанта бензиновый 4-х тактный двигатель, ",249890,14,2 строк → 1; min_price=249890; best_merchant='Sulpak'
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,336,32370,Δreviews=160 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116427365,Стиральный порошок Ariel Color автомат 15 кг,13690,747,Δreviews=11 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11585,791,Δreviews=28 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,140052753,Кондиционер для белья Lenor Скандинавская Весна 59 стирок 1239 мл,2644,1315,Δreviews=23 > threshold=9 (Q3+3.0·IQR)
