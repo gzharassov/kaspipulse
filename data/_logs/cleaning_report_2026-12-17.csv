@@ -1,0 +1,9 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,107515171,Ложка Искринка белая 10 шт,90,83,2 строк → 1; min_price=90; best_merchant='30420557'
+2_dedup,merged,duplicate_sku,107515171,Ложка Искринка белая 10 шт,90,83,2 строк → 1; min_price=90; best_merchant='30420557'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,393,32449,2 строк → 1; min_price=393; best_merchant='12650053'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,393,32449,2 строк → 1; min_price=393; best_merchant='12650053'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,583,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,583,2 строк → 1; min_price=405; best_merchant='Magnum'
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,393,32449,Δreviews=79 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11590,804,Δreviews=13 > threshold=9 (Q3+3.0·IQR)
