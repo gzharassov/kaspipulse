@@ -1,0 +1,23 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,107515171,Ложка Искринка белая 10 шт,90,83,2 строк → 1; min_price=90; best_merchant='30420557'
+2_dedup,merged,duplicate_sku,107515171,Ложка Искринка белая 10 шт,90,83,2 строк → 1; min_price=90; best_merchant='30420557'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,390,32522,2 строк → 1; min_price=390; best_merchant='Atechnics'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,390,32522,2 строк → 1; min_price=390; best_merchant='Atechnics'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,584,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,584,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,106168691,Бумага туалетная Familia 2 слоя 4 шт,599,162,2 строк → 1; min_price=599; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,106168691,Бумага туалетная Familia 2 слоя 4 шт,599,162,2 строк → 1; min_price=599; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,109319840,Тарелка Мистерия без секций белая D-219 мм 10 шт,489,17,2 строк → 1; min_price=489; best_merchant='30428785'
+2_dedup,merged,duplicate_sku,109319840,Тарелка Мистерия без секций белая D-219 мм 10 шт,489,17,2 строк → 1; min_price=489; best_merchant='30428785'
+2_dedup,merged,duplicate_sku,115258551,"Покрывало с наволочками Tencel Ромб 220х240 см, хлопок, полиэстер, серый",8399,982,2 строк → 1; min_price=8399; best_merchant='30353323'
+2_dedup,merged,duplicate_sku,115258551,"Покрывало с наволочками Tencel Ромб 220х240 см, хлопок, полиэстер, серый",8399,982,2 строк → 1; min_price=8399; best_merchant='30353323'
+2_dedup,merged,duplicate_sku,134042488,"Royal Touch набор контейнеров LB-01 4 шт, полипропилен",4900,198,2 строк → 1; min_price=4900; best_merchant='13629009'
+2_dedup,merged,duplicate_sku,134042488,"Royal Touch набор контейнеров LB-01 4 шт, полипропилен",4900,198,2 строк → 1; min_price=4900; best_merchant='13629009'
+2_dedup,merged,duplicate_sku,131457224,"Чайник Granhel Eco line series GP-006 1.5 л, боросиликатное стекло",11000,202,2 строк → 1; min_price=11000; best_merchant='403013'
+2_dedup,merged,duplicate_sku,131457224,"Чайник Granhel Eco line series GP-006 1.5 л, боросиликатное стекло",11000,202,2 строк → 1; min_price=11000; best_merchant='403013'
+6_outliers,flagged,abnormal_delta_reviews,118084122,Перчатки одноразовые 061709152 прозрачный 100 шт,257,297,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,390,32522,Δreviews=73 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11585,814,Δreviews=10 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142513353,"Подушка NikStory 50x70 см, файбер",1590,1386,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,140052753,Кондиционер для белья Lenor Скандинавская Весна 59 стирок 1239 мл,2644,1325,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,143846064,"Подушка NikStory 50x70 см, силиконизированное волокно",3590,1221,Δreviews=9 > threshold=5 (Q3+3.0·IQR)
