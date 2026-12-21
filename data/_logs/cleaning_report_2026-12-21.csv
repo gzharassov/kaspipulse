@@ -1,0 +1,18 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,329,32801,2 строк → 1; min_price=329; best_merchant='Sulpak'
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,329,32801,2 строк → 1; min_price=329; best_merchant='Sulpak'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,584,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,405,584,2 строк → 1; min_price=405; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,104962569,Бумага туалетная Белоснежка 12 шт,1725,1111,2 строк → 1; min_price=1725; best_merchant='30455805'
+2_dedup,merged,duplicate_sku,104962569,Бумага туалетная Белоснежка 12 шт,1725,1111,2 строк → 1; min_price=1725; best_merchant='30455805'
+2_dedup,merged,duplicate_sku,134382916,"Набор контейнеров Стеклянный контейнер - 12 24 шт, пластик, стекло, бакелит",8951,75,2 строк → 1; min_price=8951; best_merchant='30394088'
+2_dedup,merged,duplicate_sku,134382916,"Набор контейнеров Стеклянный контейнер - 12 24 шт, пластик, стекло, бакелит",8951,75,2 строк → 1; min_price=8951; best_merchant='30394088'
+6_outliers,flagged,abnormal_delta_reviews,118084122,Перчатки одноразовые 061709152 прозрачный 100 шт,255,315,Δreviews=10 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,329,32801,Δreviews=211 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,116396568,Стиральный порошок Tide Color автомат 15 кг,11590,830,Δreviews=11 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142513353,"Подушка NikStory 50x70 см, файбер",1590,1413,Δreviews=18 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,135155941,"Сковорода MasterShef Гранит 28 см с антипригарным покрытием, алюминий",14370,1145,Δreviews=10 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,114269290,Отбеливатель Taza кислородный 1000 гр,2550,11240,Δreviews=12 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,140052753,Кондиционер для белья Lenor Скандинавская Весна 59 стирок 1239 мл,2644,1343,Δreviews=10 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,143846064,"Подушка NikStory 50x70 см, силиконизированное волокно",3590,1242,Δreviews=14 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,138652603,"Подушка NikStory 50x70 см, файбер",1390,1634,Δreviews=19 > threshold=9 (Q3+3.0·IQR)
