@@ -1,0 +1,12 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,515,587,2 строк → 1; min_price=515; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,515,587,2 строк → 1; min_price=515; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,143080269,Бумажные салфетки XianLi 6 шт,1250,1480,2 строк → 1; min_price=1250; best_merchant='30334722'
+2_dedup,merged,duplicate_sku,143080269,Бумажные салфетки XianLi 6 шт,1250,1480,2 строк → 1; min_price=1250; best_merchant='30334722'
+2_dedup,merged,duplicate_sku,117157264,"Шланг для полива Rubex 50 м, 20 мм",31697,143,"2 строк → 1; min_price=31697; best_merchant='30309733, 30459897'"
+2_dedup,merged,duplicate_sku,117157264,"Шланг для полива Rubex 50 м, 20 мм",31700,143,"2 строк → 1; min_price=31697; best_merchant='30309733, 30459897'"
+2_dedup,merged,duplicate_sku,107597890,"Тюль 400x270 см 1 шт, сетка, белый",3567,2203,2 строк → 1; min_price=3567; best_merchant='30357674'
+2_dedup,merged,duplicate_sku,107597890,"Тюль 400x270 см 1 шт, сетка, белый",3567,2203,2 строк → 1; min_price=3567; best_merchant='30357674'
+6_outliers,flagged,abnormal_delta_reviews,120089765,"Ортопедическая подушка NikStory 40x60 см, пена с памятью формы, пена с эффектом ",6200,1983,Δreviews=14 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,338,33539,Δreviews=126 > threshold=9 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,143846064,"Подушка NikStory 50x70 см, силиконизированное волокно",3590,1293,Δreviews=11 > threshold=9 (Q3+3.0·IQR)
