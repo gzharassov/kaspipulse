@@ -1,0 +1,17 @@
+stage,action,reason,product_id,name,price,reviews_count,detail
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,287,33696,"2 строк → 1; min_price=286; best_merchant='001KZ, Sulpak'"
+2_dedup,merged,duplicate_sku,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,286,33696,"2 строк → 1; min_price=286; best_merchant='001KZ, Sulpak'"
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,515,588,2 строк → 1; min_price=515; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,107070922,Тряпка для кухни Santex 3 шт,515,588,2 строк → 1; min_price=515; best_merchant='Magnum'
+2_dedup,merged,duplicate_sku,143080269,Бумажные салфетки XianLi 6 шт,1250,1481,2 строк → 1; min_price=1250; best_merchant='30334722'
+2_dedup,merged,duplicate_sku,143080269,Бумажные салфетки XianLi 6 шт,1250,1481,2 строк → 1; min_price=1250; best_merchant='30334722'
+6_outliers,flagged,abnormal_delta_reviews,133571928,Влажные салфетки Flovell Care Fruits 15 шт белый,30,23983,Δreviews=168 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,102175971,Салфетки влажные Flovell Care Classic розовые 120 шт,286,33696,Δreviews=157 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,113352468,"Скатерть Водоотталкивающая. Тканевая 160x120 см, лен, хлопок, полипропилен, 1 шт",3218,1801,Δreviews=13 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,120089765,"Ортопедическая подушка NikStory 40x60 см, пена с памятью формы, пена с эффектом ",6200,1989,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142513353,"Подушка NikStory 50x70 см, файбер",1590,1474,Δreviews=13 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,123617797,"Ортопедическая подушка NikStory 40x60 см, пенополиуретан, латекс, пена с памятью",7300,793,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,143846064,"Подушка NikStory 50x70 см, силиконизированное волокно",3590,1308,Δreviews=15 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,113512891,Умное зеркало настенное 70x170 см,18982,1054,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,142288145,UNIMART гигрометр 707000002,1450,1071,Δreviews=6 > threshold=5 (Q3+3.0·IQR)
+6_outliers,flagged,abnormal_delta_reviews,138652603,"Подушка NikStory 50x70 см, файбер",1390,1688,Δreviews=7 > threshold=5 (Q3+3.0·IQR)
